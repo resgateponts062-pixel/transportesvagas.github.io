@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#08121F">
-<title>RH TRANSPORTES</title>
+<title>RH TRANSPORTES DRIVER</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -132,7 +132,7 @@
   .ticket::before,.ticket::after{content:"";position:absolute;top:118px;width:22px;height:22px;border-radius:50%;background:var(--bg);border:1px solid var(--line2)}
   .ticket::before{left:-12px;clip-path:inset(0 0 0 50%)}.ticket::after{right:-12px;clip-path:inset(0 50% 0 0)}
   .ticket small{color:var(--mut);font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:1.2px}
-  .code{font-family:var(--head);font-stretch:120%;font-size:26px;font-weight:900;color:var(--acc);letter-spacing:.5px;margin:6px 0 16px;user-select:all;white-space:nowrap;overflow-x:auto;display:block;}
+  .code{font-family:var(--head);font-stretch:120%;font-size:30px;font-weight:900;color:var(--acc);letter-spacing:1px;margin:6px 0 16px;user-select:all}
   .copy{width:100%;padding:14px;border-radius:13px;border:0;background:#fff;color:#0A1628;font-family:var(--body);font-weight:700;font-size:15px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;transition:.2s}
   .copy.done{background:var(--ok);color:#fff}
   .tk-rows{margin-top:18px;border-top:1px dashed var(--line2);padding-top:6px}
@@ -184,7 +184,7 @@
   .cand .co{font-size:12.5px;color:var(--mut);margin-top:2px}
   .badge{font-size:10.5px;font-weight:700;padding:4px 9px;border-radius:999px;background:rgba(245,165,36,.12);color:var(--acc);text-transform:uppercase;white-space:nowrap;letter-spacing:.4px}
   .cand-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line2)}
-  .cand-code{font-family:var(--head);font-stretch:115%;font-size:15px;font-weight:800;letter-spacing:.5px;user-select:all;white-space:nowrap;}
+  .cand-code{font-family:var(--head);font-stretch:115%;font-size:16px;font-weight:800;letter-spacing:.5px;user-select:all}
   .cand-date{font-size:12px;color:var(--mut)}
   .mini-copy{background:var(--s3);color:var(--tx);border:1px solid var(--line2);border-radius:10px;padding:8px 12px;font-weight:600;font-family:var(--body);font-size:13px;cursor:pointer;display:flex;align-items:center;gap:6px}
   .note{font-size:12px;color:var(--mut2);text-align:center;margin-top:14px;line-height:1.45}
@@ -282,7 +282,35 @@
   .callout .ic{color:var(--acc);margin-top:2px}.callout b{display:block;color:var(--tx);margin-bottom:2px}
   .btn-wa{background:#25D366;color:#06210F;text-decoration:none}
   .actions{display:grid;gap:10px;width:100%;margin-top:16px}
-  .vaga-info-btn{background:none;border:0;color:var(--acc);font-size:12px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:4px;margin-top:6px;padding:0;}
+
+  /* ---------- Processo: documentos, entrevista, contrato ---------- */
+  .tabbar{grid-template-columns:repeat(4,1fr)}
+  .prog{background:var(--s1);border:1px solid var(--line2);border-radius:22px;padding:18px;margin-bottom:16px}
+  .prog b{font-family:var(--head);font-stretch:115%;font-size:30px;font-weight:900;color:var(--acc)}
+  .prog small{color:var(--mut);font-size:13px;margin-left:8px}
+  .prog .bar{margin-top:12px}
+  .js{display:flex;gap:14px;align-items:center;background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:15px;margin-bottom:10px;width:100%;text-align:left;color:var(--tx);font-family:var(--body);cursor:pointer}
+  .js.now{border-color:var(--acc);background:rgba(245,165,36,.06)}
+  .js.done{border-color:rgba(43,212,125,.35)}
+  .js.lock{opacity:.5}
+  .js .dot{width:36px;height:36px;font-size:14px}
+  .js b{display:block;font-size:15.5px;font-weight:700}.js span{font-size:13px;color:var(--mut)}
+  .js>.ic{margin-left:auto;color:var(--mut2)}
+  .docrow{display:flex;align-items:center;gap:12px;padding:13px 0}.docrow+.docrow{border-top:1px solid var(--line)}
+  .docrow>div{min-width:0}.docrow b{display:block;font-size:14.5px}
+  .docrow small{display:block;color:var(--mut);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .docrow .mini-copy{margin-left:auto}
+  .docrow.ok .vaga-ic{color:var(--ok)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:8px}
+  .pk{padding:12px 4px;border-radius:12px;border:1px solid var(--line2);background:var(--s2);color:var(--mut);font-family:var(--body);font-weight:600;font-size:13.5px;cursor:pointer;text-align:center}
+  .pk.on{border-color:var(--acc);background:rgba(245,165,36,.1);color:var(--tx)}
+  .contract{max-height:230px;overflow-y:auto;background:var(--s2);border:1px solid var(--line2);border-radius:14px;padding:14px;font-size:13px;line-height:1.55;color:#C9D4E3}
+  .contract p{margin-bottom:10px}.contract b{color:var(--tx)}
+  .sig{position:relative;background:#fff;border-radius:14px;height:130px;touch-action:none;margin-top:2px}
+  .sig canvas{width:100%;height:100%;display:block;border-radius:14px;touch-action:none}
+  .sig span{position:absolute;left:14px;bottom:10px;font-size:12px;color:#8A94A6;pointer-events:none}
+  .check input:disabled{opacity:.4}
 </style>
 </head>
 <body>
@@ -293,7 +321,7 @@
     <div class="appbar">
       <div class="logo">
         <div class="logo-mark"><svg class="ic"><use href="#i-truck"/></svg></div>
-        <div class="logo-txt">RH<br><span>TRANSPORTES</span></div>
+        <div class="logo-txt">RH TRANSPORTES<br><span>DRIVER</span></div>
       </div>
       <div class="avatar-btn" data-avatar onclick="openProfile()"></div>
     </div>
@@ -359,11 +387,11 @@
     <div class="welcome-body">
       <div class="eyebrow">Banco de motoristas</div>
       <h1 class="h">Sua próxima <em>rota</em><br>começa aqui.</h1>
-      <p>Escolha uma vaga aberta, preencha seu cadastro com segurança e acompanhe tudo pelo seu perfil.</p>
+      <p>Escolha uma vaga, faça seu cadastro, envie os documentos, agende a entrevista e assine o contrato digital. Tudo pelo celular.</p>
       <div class="features">
-        <div class="feat"><svg class="ic lg"><use href="#i-clock"/></svg><b>2 minutos</b><span>para preencher</span></div>
-        <div class="feat"><svg class="ic lg"><use href="#i-user"/></svg><b>Perfil</b><span>acompanhe tudo</span></div>
-        <div class="feat"><svg class="ic lg"><use href="#i-star"/></svg><b>Análise</b><span>retorno do RH</span></div>
+        <div class="feat"><svg class="ic lg"><use href="#i-user"/></svg><b>Cadastro</b><span>em 2 minutos</span></div>
+        <div class="feat"><svg class="ic lg"><use href="#i-phone"/></svg><b>Entrevista</b><span>responda online</span></div>
+        <div class="feat"><svg class="ic lg"><use href="#i-clip"/></svg><b>Contrato</b><span>assine no celular</span></div>
       </div>
     </div>
 
@@ -382,7 +410,7 @@
     </div>
     <div class="promo">
       <div class="promo-ic"><svg class="ic lg"><use href="#i-briefcase"/></svg></div>
-      <div><b id="promoCount">Vagas abertas</b><p>Toque na vaga para ver detalhes e benefícios</p></div>
+      <div><b id="promoCount">Vagas abertas</b><p>Escolha a vaga para prosseguir</p></div>
     </div>
     <div class="filters" id="jobFilters"></div>
     <div id="jobList"></div>
@@ -394,7 +422,7 @@
   <section class="screen" id="form">
     <div class="appbar">
       <div class="icon-btn" onclick="go('jobs')"><svg class="ic"><use href="#i-left"/></svg></div>
-      <div class="title-block"><div class="h">Seu cadastro</div><small>RH TRANSPORTES</small></div>
+      <div class="title-block"><div class="h">Seu cadastro</div><small>RH TRANSPORTES DRIVER</small></div>
     </div>
     <div class="selected-pill">
       <div class="vaga-ic" id="pillIc"></div>
@@ -434,7 +462,7 @@
     </form>
   </section>
 
-  <!-- ============ 4. STATUS E CÓDIGO DA VAGA ============ -->
+  <!-- ============ 4. STATUS E PROTOCOLO ============ -->
   <section class="screen" id="status">
     <div id="stWork">
       <div class="spin" id="stRing"><div class="spinner"></div></div>
@@ -446,14 +474,15 @@
     <div id="stDone" style="display:none">
       <div class="ok-ring"><div><svg class="ic"><use href="#i-check"/></svg></div></div>
       <h1 class="h">Cadastro em análise</h1><p class="sub">Recebemos seus dados, <b id="dName"></b>.</p>
-      <div class="ticket"><small>Código da vaga</small><div class="code" id="dCode"></div>
-        <button class="copy" onclick="copyText($('dCode').textContent,this)"><svg class="ic"><use href="#i-copy"/></svg><span>Copiar código da vaga</span></button>
+      <div class="ticket"><small>Protocolo</small><div class="code" id="dCode"></div>
+        <button class="copy" onclick="copyText($('dCode').textContent,this)"><svg class="ic"><use href="#i-copy"/></svg><span>Copiar protocolo</span></button>
         <div class="tk-rows" id="dRows"></div></div>
-      <div class="callout"><svg class="ic"><use href="#i-alert"/></svg><div><b>Avise o recrutador</b>Informe que você concluiu o cadastro e envie seu código da vaga para agilizar a análise.</div></div>
+      <div class="callout"><svg class="ic"><use href="#i-alert"/></svg><div><b>Avise o recrutador</b>Informe que você concluiu o cadastro e envie seu protocolo para agilizar a análise.</div></div>
       <div class="actions">
         <a class="btn btn-wa" id="waBtn" style="display:none" target="_blank" rel="noopener">Avisar recrutador no WhatsApp</a>
         <button class="btn btn-ghost" onclick="copyText(sMsg(),this)"><span>Copiar mensagem para o recrutador</span></button>
-        <button class="btn btn-primary" style="margin-top:6px" onclick="openPremium()"><svg class="ic"><use href="#i-star"/></svg>Ver vagas Premium</button>
+        <button class="btn btn-primary" style="margin-top:6px" onclick="go('journey')"><svg class="ic"><use href="#i-clip"/></svg>Continuar: documentos e entrevista</button>
+        <button class="btn btn-ghost" onclick="openPremium()"><svg class="ic"><use href="#i-star"/></svg>Ver vagas Premium</button>
         <button class="btn btn-ghost" onclick="openProfile()">Ir para meu perfil</button>
       </div>
     </div>
@@ -465,13 +494,13 @@
     <div class="login-head">
       <div class="lock"><svg class="ic"><use href="#i-lock"/></svg></div>
       <h1 class="h">Entrar no perfil</h1>
-      <p>Use seu WhatsApp e o código da vaga<br>que você recebeu na inscrição.</p>
+      <p>Use seu WhatsApp e o número do protocolo<br>que você recebeu na inscrição.</p>
     </div>
     <form id="loginForm" novalidate>
-      <div class="login-err" id="loginErr"><svg class="ic sm"><use href="#i-alert"/></svg>WhatsApp ou código da vaga não encontrados.</div>
+      <div class="login-err" id="loginErr"><svg class="ic sm"><use href="#i-alert"/></svg>WhatsApp ou protocolo não encontrados.</div>
       <div class="field"><label class="lb" for="lPhone">WhatsApp</label>
         <div class="inp"><svg class="ic"><use href="#i-phone"/></svg><input id="lPhone" inputmode="numeric" placeholder="(00) 00000-0000" maxlength="15"></div></div>
-      <div class="field"><label class="lb" for="lCode">Código da vaga</label>
+      <div class="field"><label class="lb" for="lCode">Número do protocolo</label>
         <div class="inp"><svg class="ic"><use href="#i-hash"/></svg><input id="lCode" placeholder="RH-2026-000000" autocapitalize="characters"></div></div>
       <button class="btn btn-primary" type="submit" style="margin-top:8px">Entrar</button>
     </form>
@@ -523,13 +552,25 @@
       <div class="data-row"><svg class="ic"><use href="#i-id"/></svg>CNH <b id="pCnh2">—</b></div>
     </div>
     <button class="btn btn-danger" style="margin-top:22px" onclick="askLogout()"><svg class="ic"><use href="#i-logout"/></svg>Sair da conta</button>
-    <p class="note">Para entrar de novo, use seu WhatsApp + código da vaga.</p>
+    <p class="note">Para entrar de novo, use seu WhatsApp + número do protocolo.</p>
+  </section>
+
+    <!-- ============ PROCESSO SELETIVO ============ -->
+  <section class="screen tabbed" id="journey">
+    <div class="appbar">
+      <div class="title-block"><div class="h">Meu processo</div><small id="jSub">Cadastro, entrevista e contrato</small></div>
+      <div class="avatar-btn" data-avatar onclick="openProfile()"></div>
+    </div>
+    <div class="prog"><b id="jPct">0%</b><small id="jTxt"></small><div class="bar"><i id="jBar"></i></div></div>
+    <div id="jSteps"></div>
+    <p class="note">Seus dados são usados somente pelo RH neste processo seletivo.</p>
   </section>
 
   <!-- ============ TAB BAR ============ -->
   <nav class="tabbar" id="tabbar">
+    <button class="tab" data-tab="journey" onclick="tabGo('journey')"><svg class="ic lg"><use href="#i-clip"/></svg>Processo</button>
     <button class="tab" data-tab="jobs" onclick="tabGo('jobs')"><svg class="ic lg"><use href="#i-briefcase"/></svg>Vagas</button>
-    <button class="tab" data-tab="premium" onclick="tabGo('premium')"><svg class="ic lg"><use href="#i-star"/></svg>Premium</button>
+    <button class="tab" data-tab="premium" onclick="tabGo('premium')"><span class="new">+30%</span><svg class="ic lg"><use href="#i-star"/></svg>Premium</button>
     <button class="tab" data-tab="profile" onclick="tabGo('profile')"><svg class="ic lg"><use href="#i-user"/></svg>Perfil</button>
   </nav>
 
@@ -537,13 +578,16 @@
   <div class="modal" id="logoutModal" onclick="if(event.target===this)closeModal('logoutModal')">
     <div class="sheet"><div class="grab"></div>
       <h3 class="h">Sair da conta?</h3>
-      <p class="m">Guarde seu código da vaga para entrar novamente.</p>
+      <p class="m">Guarde seu número de protocolo para entrar novamente.</p>
       <button class="btn btn-primary" onclick="logout()">Sim, sair</button>
       <button class="btn btn-ghost" onclick="closeModal('logoutModal')">Cancelar</button>
     </div>
   </div>
   <div class="modal" id="jobModal" onclick="if(event.target===this)closeModal('jobModal')">
     <div class="sheet" id="jobSheet"></div>
+  </div>
+  <div class="modal" id="stepModal" onclick="if(event.target===this)closeStep()">
+    <div class="sheet" id="stepSheet"></div>
   </div>
 
   <div class="toast" id="toast"><svg class="ic sm"><use href="#i-check"/></svg><span></span></div>
@@ -584,93 +628,65 @@
 <script>
   const FOTO_HERO = "";      
   const WHATSAPP_RH = "";    
-  const API_URL = "";        
+  const API_URL = "";
+  const CODIGO_RH = "";   /* opcional: se preencher, o candidato precisa digitar este código (passado pelo recrutador) para assinar */
+  const EMPRESA = "RH TRANSPORTES DRIVER";
+  /* MODELO de contrato: peça para seu jurídico/contador revisar. Use {nome} {cpf} {cidade} {vaga} {sal} */
+  const CONTRATO = [
+    'OBJETO. A EMPREGADORA contrata o(a) EMPREGADO(A) para exercer a função de {vaga}, em regime CLT, com base em {cidade}.',
+    'REMUNERAÇÃO. Salário de {sal}, pago mensalmente na conta bancária informada no cadastro, mais os benefícios previstos em lei e na convenção coletiva da categoria.',
+    'JORNADA. A jornada, os descansos e o registro de jornada seguem a CLT, a Lei do Motorista Profissional e a convenção coletiva aplicável.',
+    'HABILITAÇÃO. O(A) EMPREGADO(A) deve manter a CNH na categoria exigida e dentro da validade, e fazer os exames obrigatórios nos prazos legais.',
+    'RESPONSABILIDADES. O(A) EMPREGADO(A) deve cumprir o Código de Trânsito, zelar pelo veículo e pela carga e seguir as normas de segurança da empresa.',
+    'DADOS PESSOAIS. Os dados informados serão tratados conforme a LGPD, somente para contratação, folha de pagamento e obrigações legais.',
+    'VIGÊNCIA. O contrato começa na data de admissão informada pelo RH, podendo ter período de experiência nos termos da lei.',
+    'ASSINATURA ELETRÔNICA. As partes concordam em assinar este contrato por meio eletrônico, reconhecendo a autenticidade do registro (data, hora e código de autenticação).'
+  ];        
 
   const BANCOS = [['001','Banco do Brasil'],['033','Santander'],['104','Caixa Econômica Federal'],['237','Bradesco'],['341','Itaú Unibanco'],['260','Nubank'],['077','Banco Inter'],['336','C6 Bank'],['290','PagBank'],['323','Mercado Pago'],['380','PicPay'],['212','Banco Original'],['422','Safra'],['756','Sicoob'],['748','Sicredi'],['041','Banrisul'],['070','BRB'],['004','Banco do Nordeste'],['003','Banco da Amazônia'],['735','Neon'],['655','Votorantim'],['208','BTG Pactual'],['197','Stone'],['403','Cora'],['136','Unicred'],['085','Ailos'],['121','Agibank'],['654','Digio'],['623','Banco Pan'],['218','BS2'],['633','Rendimento'],['389','Mercantil do Brasil'],['318','BMG']];
   const UFS = 'AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO'.split(' ');
 
-  /* VAGAS GERAIS COM BENEFÍCIOS PRÓPRIOS E REAIS */
+  /* VAGAS GERAIS COM URGÊNCIA PARA CARRETEIRO E OUTRAS */
   const VAGAS = [
-    {
-      id:10, ic:'i-trailer', t:'Motorista Carreteiro Geral · Frota Nacional', m:'CNH E · Qualquer Implemento', sal:'R$ 9.100', tag:'Urgente', hot:true,
-      desc:'Oportunidade abrangente para motoristas carreteiros com CNH E operando qualquer tipo de carreta (Baú, Sider, Graneleiro, Basculante ou Porta-Container) em rotas por todo o Brasil.',
-      ben:['Diárias de viagem garantidas','Vale-alimentação mensal','Plano de saúde médico e odontológico','Seguro de vida','Premiação por desempenho']
-    },
-    {
-      id:1, ic:'i-trailer', t:'Motorista Carreteiro · Braspress', m:'CNH E · Viagens Longas', sal:'R$ 8.580', tag:'Urgente', hot:true,
-      desc:'Transporte nacional de carga seca e fracionada em rotas de alta demanda pela Braspress. Frota moderna rastreada.',
-      ben:['Diárias de viagem garantidas','Vale-refeição / Alimentação','Plano de saúde médico e odontológico','Seguro de vida em grupo','Bonificação por quilometragem rodada']
-    },
-    {
-      id:2, ic:'i-trailer', t:'Motorista Carreteiro Bitrem · JSL S.A.', m:'CNH E · Safra & Grãos', sal:'R$ 9.680', tag:'Urgente', hot:true,
-      desc:'Operação dedicada ao escoamento de grãos e commodities agrícolas com a JSL. Rotas para os principais portos.',
-      ben:['Diárias atrativas por viagem','Prêmio de safra e produtividade','Vale-alimentação','Plano de saúde familiar','Seguro de vida integral']
-    },
-    {
-      id:3, ic:'i-truck', t:'Motorista de Truck · Rodonaves', m:'CNH C · Regional', sal:'R$ 5.720', tag:'Aberta',
-      desc:'Distribuição de mercadorias e entregas fracionadas em rotas regionais da Rodonaves com retorno frequente.',
-      ben:['Vale-refeição diário','Vale-alimentação mensal','Assistência médica','Seguro de vida','Horas extras remuneradas']
-    },
-    {
-      id:4, ic:'i-truck', t:'Motorista Truck Baú · Total Express', m:'CNH C · Entregas capital', sal:'R$ 7.150', tag:'Aberta',
-      desc:'Operação de entregas urbanas e e-commerce com a Total Express na Grande São Paulo.',
-      ben:['Vale-refeição R$ 38/dia','Vale-transporte ou auxílio combustível','Plano de saúde','Cesta básica de alimentos','Seguro de vida']
-    },
-    {
-      id:5, ic:'i-snow', t:'Motorista Truck Refrigerado · DHL', m:'CNH C · Rota interior', sal:'R$ 7.920', tag:'Urgente', hot:true,
-      desc:'Transporte de produtos perecíveis e farmacêuticos com controle rigoroso de temperatura na DHL Supply Chain.',
-      ben:['Adicional de periculosidade/insalubridade','Vale-refeição','Plano de saúde','Seguro de vida','Folgas semanais garantidas']
-    },
-    {
-      id:6, ic:'i-fuel', t:'Motorista Toco Munck · Transpes', m:'CNH C · Curso de munck', sal:'R$ 7.590', tag:'Aberta',
-      desc:'Operação de guindastes veiculares (Munck) para cargas pesadas em parceria com a Transpes Transportes.',
-      ben:['Adicional por operação de equipamento','Vale-refeição','Plano de saúde','EPIs de alta qualidade fornecidos','Seguro de vida']
-    },
-    {
-      id:7, ic:'i-users', t:'Motorista Rodoviário · Viação Cometa', m:'CNH D · Viagens interestaduais', sal:'R$ 8.250', tag:'Urgente', hot:true,
-      desc:'Condução de ônibus em linhas interestaduais de média e longa distância com a Viação Cometa.',
-      ben:['Diárias de viagem','Plano de saúde familiar','Seguro de vida','Adicional noturno','Seguro de assistência em viagem']
-    },
-    {
-      id:8, ic:'i-box', t:'Ajudante de Carga · FedEx Express', m:'Sem CNH · Carga e descarga', sal:'R$ 2.640', tag:'Aberta',
-      desc:'Auxílio na conferência e movimentação de cargas expressas nos galpões e centros de distribuição da FedEx.',
-      ben:['Vale-refeição','Vale-transporte','Cesta básica','Plano odontológico','Seguro de vida']
-    },
-    {
-      id:9, ic:'i-clip', t:'Conferente · JSL Logística', m:'Galpão · Escala 6x1', sal:'R$ 3.190', tag:'Aberta',
-      desc:'Conferência de notas fiscais e controle de fluxo logístico nos terminais de operação da JSL.',
-      ben:['Vale-refeição','Vale-alimentação','Plano de saúde','Auxílio-creche','Seguro de vida']
-    },
+    {id:1,  ic:'i-trailer', t:'Motorista Carreteiro',        m:'CNH E · Viagens Longas',     sal:'R$ 11.154', tag:'Urgente', hot:true},
+    {id:2,  ic:'i-trailer', t:'Motorista Carreteiro Bitrem', m:'CNH E · Safra & Grãos',      sal:'R$ 12.584', tag:'Urgente', hot:true},
+    {id:3,  ic:'i-truck',   t:'Motorista de Truck',          m:'CNH C · Regional',           sal:'R$ 7.436', tag:'Aberta'},
+    {id:4,  ic:'i-truck',   t:'Motorista Truck Baú',         m:'CNH C · Entregas capital',   sal:'R$ 9.295', tag:'Aberta'},
+    {id:5,  ic:'i-snow',    t:'Motorista Truck Refrigerado', m:'CNH C · Rota interior',      sal:'R$ 10.296', tag:'Urgente', hot:true},
+    {id:6,  ic:'i-fuel',    t:'Motorista Toco Munck',        m:'CNH C · Curso de munck',     sal:'R$ 9.867', tag:'Aberta'},
+    {id:7,  ic:'i-users',   t:'Motorista Rodoviário',        m:'CNH D · Viagens interestaduais', sal:'R$ 10.725', tag:'Urgente', hot:true},
+    {id:8,  ic:'i-box',     t:'Ajudante de Carga',           m:'Sem CNH · Carga e descarga', sal:'R$ 3.432', tag:'Aberta'},
+    {id:9,  ic:'i-clip',    t:'Conferente',                  m:'Galpão · Escala 6x1',        sal:'R$ 4.147', tag:'Aberta'},
   ];
   const CNH_FILTROS = ['Todas','CNH C','CNH D','CNH E','Sem CNH'];
   let jobFilter = 'Todas';
 
-  /* VAGAS PREMIUM (Sem o texto "+ 10% Reajuste", com SALÁRIO MENSAL) */
+  /* VAGAS PREMIUM COM SALÁRIOS AUMENTADOS EM 10% */
   const PREMIUM = [
-    {id:'p1', co:'Braspress', ini:'BP', cor:'#E11D48', role:'Motorista Carreteiro Bitrem', sal:10780, loc:'Brasil inteiro', cat:'Carreta', cnh:'E', tipo:'Viagens longas',
-      desc:'Transporte nacional de carga seca e fracionada em rotas de alta demanda. Frota moderna rastreada via satélite.',
-      ben:['Diárias de viagem','Vale-refeição','Plano de saúde médico e odontológico','Seguro de vida','Bônus por quilometragem']},
-    {id:'p2', co:'FedEx Express', ini:'FX', cor:'#4F46E5', role:'Motorista Rodotrem', sal:12320, loc:'Brasil inteiro', cat:'Carreta', cnh:'E', tipo:'Rota Sudeste',
-      desc:'Operação logística expressa de grande porte com caminhões novos. Escala rigorosa e sem carga/descarga pelo motorista.',
-      ben:['Diárias atrativas','Vale-alimentação','PLR anual','Plano de saúde familiar','Caminhão 2025/2026']},
-    {id:'p3', co:'JSL S.A.', ini:'JS', cor:'#0284C7', role:'Carreteiro Graneleiro / Safra', sal:10120, loc:'Brasil inteiro', cat:'Carreta', cnh:'E', tipo:'Safra e commodities',
-      desc:'Escoamento de grãos e commodities agrícolas para os principais portos do país. Suporte completo em base.',
-      ben:['Prêmio de safra','Vale-refeição','Plano de saúde','Seguro de vida','Alojamento estruturado']},
-    {id:'p4', co:'Total Express', ini:'TE', cor:'#0D9488', role:'Motorista Truck Baú', sal:9020, loc:'Brasil inteiro', cat:'Truck', cnh:'C', tipo:'Entregas urbanas',
-      desc:'Distribuição de cargas e e-commerce na Grande São Paulo. Rota programada com ajudante dedicado.',
-      ben:['Vale-refeição R$ 42/dia','Vale-transporte ou combustível','Plano de saúde','Cesta básica','Convênio farmácia']},
-    {id:'p5', co:'DHL Supply Chain', ini:'DH', cor:'#D97706', role:'Motorista Truck Refrigerado', sal:9570, loc:'Brasil inteiro', cat:'Truck', cnh:'C', tipo:'Perecíveis',
-      desc:'Transporte de produtos perecíveis e farmacêuticos com rigoroso controle de temperatura.',
-      ben:['Adicional de insalubridade','Vale-refeição','Plano de saúde','Seguro de vida integral','Folgas garantidas']},
-    {id:'p6', co:'Transpes Transportes', ini:'TP', cor:'#475569', role:'Motorista Toco Munck', sal:9790, loc:'Brasil inteiro', cat:'Truck', cnh:'C', tipo:'Cargas pesadas',
-      desc:'Operação de guindastes veiculares (Munck) para movimentação de equipamentos industriais.',
-      ben:['Adicional de operação','Vale-refeição','Plano de saúde','EPIs de alta qualidade','Hora extra remunerada']},
-    {id:'p7', co:'Viação Cometa', ini:'VC', cor:'#16A34A', role:'Motorista Rodoviário', sal:9460, loc:'Brasil inteiro', cat:'Passageiros', cnh:'D', tipo:'Linhas interestaduais',
-      desc:'Condução de ônibus em linhas de média e longa distância com foco em conforto e segurança dos passageiros.',
-      ben:['Diárias de viagem','Plano de saúde familiar','Seguro de assistência em viagem','Adicional noturno','Treinamento contínuo']},
-    {id:'p8', co:'Rodonaves Transportes', ini:'RN', cor:'#2563EB', role:'Motorista Truck Baú', sal:9150, loc:'Brasil inteiro', cat:'Truck', cnh:'C', tipo:'Regional',
-      desc:'Atendimento a rotas e filiais no interior paulista com retorno frequente para a base.',
-      ben:['Vale-refeição','Vale-alimentação','Plano de saúde','Seguro de vida','Plano de carreira']}
+    {id:'p1', co:'Rodocerrado Logística', ini:'RC', cor:'#2563EB', role:'Motorista Carreteiro Bitrem', sal:14014, loc:'Rondonópolis / MT', cat:'Carreta', cnh:'E', tipo:'Viagens longas',
+      desc:'Transporte de grãos entre MT e portos de SP e PR. Saídas semanais, retorno para casa a cada 15 dias e frota com rastreamento.',
+      ben:['Diárias de viagem','Vale-refeição','Plano de saúde','Seguro de vida','Bônus por km']},
+    {id:'p2', co:'Expresso Serra Azul', ini:'SA', cor:'#0EA5A4', role:'Motorista Rodotrem', sal:16016, loc:'Cascavel / PR', cat:'Carreta', cnh:'E', tipo:'Rota Sul–Sudeste',
+      desc:'Operação dedicada com caminhões 2024. Escala organizada, sem carga e descarga pelo motorista.',
+      ben:['Diárias de viagem','Vale-alimentação','PLR','Plano odontológico','Caminhão novo']},
+    {id:'p3', co:'Horizonte Cargas', ini:'HC', cor:'#7C3AED', role:'Carreteiro Frigorificado', sal:13156, loc:'Chapecó / SC', cat:'Frigorífico', cnh:'E', tipo:'Baú refrigerado',
+      desc:'Transporte de carnes e alimentos congelados para o Sudeste. Experiência com câmara fria é um diferencial.',
+      ben:['Vale-refeição','Vale-alimentação','Plano de saúde','Seguro de vida']},
+    {id:'p4', co:'Via Atlântica Log', ini:'VA', cor:'#DC2626', role:'Motorista Tanque (MOPP)', sal:15015, loc:'Paulínia / SP', cat:'Tanque', cnh:'E', tipo:'Combustíveis',
+      desc:'Distribuição de combustíveis para postos da região. Curso MOPP obrigatório, retorno diário para base.',
+      ben:['Periculosidade 30%','Vale-refeição','Plano de saúde','PLR','Retorno diário']},
+    {id:'p5', co:'Norte Frio Transportes', ini:'NF', cor:'#0891B2', role:'Motorista Truck Refrigerado', sal:12012, loc:'Goiânia / GO', cat:'Truck', cnh:'C', tipo:'Regional',
+      desc:'Entregas para supermercados em GO e DF. Jornada de segunda a sábado com folga semanal garantida.',
+      ben:['Vale-refeição','Vale-alimentação','Plano de saúde','Folga semanal']},
+    {id:'p6', co:'Transvale Pinheiros', ini:'TP', cor:'#EA580C', role:'Carreteiro Graneleiro', sal:13728, loc:'Uberlândia / MG', cat:'Carreta', cnh:'E', tipo:'Safra / grãos',
+      desc:'Contratação para a safra com possibilidade de efetivação. Rotas MG–GO–SP.',
+      ben:['Diárias de viagem','Bônus de safra','Vale-refeição','Seguro de vida']},
+    {id:'p7', co:'Atlas Mudanças & Cargas', ini:'AM', cor:'#16A34A', role:'Motorista Truck Baú', sal:11726, loc:'São Paulo / SP', cat:'Truck', cnh:'C', tipo:'Capital e Grande SP',
+      desc:'Entregas programadas com ajudante incluso. Sai e volta no mesmo dia, sem pernoite.',
+      ben:['Vale-refeição R$ 38/dia','Vale-alimentação','Vale-transporte','Plano de saúde','Cesta básica']},
+    {id:'p8', co:'Guindastes Planalto', ini:'GP', cor:'#CA8A04', role:'Operador de Munck', sal:12727, loc:'Belo Horizonte / MG', cat:'Truck', cnh:'C', tipo:'Obras e indústria',
+      desc:'Operação de caminhão munck em obras e indústrias. Necessário curso de operador de munck em dia.',
+      ben:['Vale-refeição','Vale-alimentação','Plano de saúde','Hora extra 60%','EPIs fornecidos']},
   ];
 
   const $ = id => document.getElementById(id);
@@ -678,12 +694,13 @@
   const brl = v => v.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
   const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const onlyD = v => v.replace(/\D/g,'');
-  const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+  const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 
-  const order = ['welcome','jobs','form','status','login','premium','profile'];
-  const TAB_SCREENS = ['jobs','premium','profile'];
+  const order = ['welcome','jobs','form','status','journey','login','premium','profile'];
+  const TAB_SCREENS = ['journey','jobs','premium','profile'];
   let current = 'welcome', fromPop = false, bank = null, proprio = null, selected = null, premFilter = 'Todas';
 
+  /* Armazenamento local (usuários e sessões) */
   const mem = {};
   const store = {
     get(k, d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : (k in mem ? mem[k] : d); }catch(_){ return k in mem ? mem[k] : d; } },
@@ -700,7 +717,7 @@
   /* ---------- Navegação ---------- */
   function go(id){
     if(id === current) return;
-    if(id === 'premium' && !sessionUser()){ toast('Faça login para ver as vagas Premium', 'i-lock'); id = 'login'; }
+    if((id === 'premium' || id === 'journey') && !sessionUser()){ toast('Faça login para continuar', 'i-lock'); id = 'login'; }
     const from = $(current), to = $(id), fwd = order.indexOf(id) > order.indexOf(current);
     from.classList.remove('active'); from.classList.toggle('left', fwd);
     to.classList.remove('left'); to.classList.add('active'); to.scrollTop = 0; current = id;
@@ -709,6 +726,7 @@
     if(id === 'jobs') renderJobs();
     if(id === 'premium') renderPremium();
     if(id === 'profile') renderProfile();
+    if(id === 'journey') renderJourney();
     updateChrome();
   }
   function tabGo(id){ go(id); }
@@ -746,25 +764,19 @@
     if(ok){ toast('Copiado!'); const s=btn&&btn.querySelector('span'); if(s){ const o=s.textContent; s.textContent='Copiado'; setTimeout(()=>s.textContent=o,1800); } } else toast('Segure o texto para copiar','i-alert');
   }
 
-  /* ---------- Listagem de Vagas (Com Modal de Benefícios ao Clicar) ---------- */
+  /* ---------- Listagem de Vagas ---------- */
   function renderJobs(){
     $('jobFilters').innerHTML = CNH_FILTROS.map(c=>`<button class="fchip ${c===jobFilter?'on':''}" onclick="setJobFilter('${c}')">${c}</button>`).join('');
     $('jobList').innerHTML = '';
     const done = new Set((sessionUser()?.cands||[]).map(c=>c.job));
     const lista = VAGAS.filter(v => jobFilter==='Todas' || v.m.includes(jobFilter));
     $('promoCount').textContent = lista.length + (lista.length===1 ? ' vaga aberta' : ' vagas abertas');
-    
     lista.forEach(v=>{
       const el = document.createElement('div'); el.className = 'vaga' + (selected && selected.id===v.id ? ' sel' : ''); el.setAttribute('role','button'); el.tabIndex = 0;
       el.innerHTML = `<div class="vaga-ic">${icon(v.ic,'lg')}</div>
-        <div style="min-width:0">
-          <h3>${v.t}</h3>
-          <div class="meta">${v.m}</div>
-          <button class="vaga-info-btn" onclick="event.stopPropagation(); openJobDetails(${v.id})">${icon('i-shield','sm')} Ver benefícios e detalhes</button>
-          <div class="vaga-foot"><span class="vsal">${v.sal}<small>/mês</small></span><span class="pill ${v.hot?'hot':''}">${done.has(v.t) ? '✓ Inscrito' : v.tag}</span></div>
-        </div>
+        <div style="min-width:0"><h3>${v.t}</h3><div class="meta">${v.m}</div>
+        <div class="vaga-foot"><span class="vsal">${v.sal}<small>/mês</small></span><span class="pill ${v.hot?'hot':''}">${done.has(v.t) ? '✓ Inscrito' : v.tag}</span></div></div>
         <div class="radio"></div>`;
-      
       el.onclick = ()=>{
         document.querySelectorAll('.vaga').forEach(x=>x.classList.remove('sel'));
         el.classList.add('sel'); selected = v; $('applyBtn').disabled = false;
@@ -774,48 +786,6 @@
     });
   }
   function setJobFilter(c){ jobFilter = c; renderJobs(); }
-
-  /* Abrir Modal de Detalhes e Benefícios para Vagas do Catálogo Principal */
-  function openJobDetails(vid){
-    const v = VAGAS.find(x=>x.id===vid);
-    if(!v) return;
-    $('jobSheet').innerHTML = `<div class="grab"></div>
-      <div class="job-head">
-        <div class="co-logo" style="background:linear-gradient(145deg,var(--acc2),var(--acc)); color:var(--accInk);">${icon(v.ic,'lg')}</div>
-        <div><div class="h" style="font-size:19px">${v.t}</div><small>${icon('i-shield','sm')} RH TRANSPORTES · CLT</small></div>
-      </div>
-      <div class="job-sal"><b>${v.sal}</b><span>/ mês + benefícios</span></div>
-      <div class="kv">
-        <div><small>Contrato</small><b>CLT Efetivo</b></div>
-        <div><small>Requisito</small><b>${v.m.split('·')[0].trim()}</b></div>
-      </div>
-      <div class="sub-t">Descrição da Oportunidade</div>
-      <p class="desc">${v.desc}</p>
-      <div class="sub-t">Benefícios inclusos</div>
-      <div class="benefits">${v.ben.map(b=>`<span>${icon('i-check')}${b}</span>`).join('')}</div>
-      <button class="btn btn-primary" onclick="selectAndApply(${v.id})">Selecionar esta vaga e cadastrar ${icon('i-arrow')}</button>
-      <button class="btn btn-ghost" onclick="closeModal('jobModal')">Voltar</button>`;
-    $('jobModal').classList.add('show');
-  }
-
-  function selectAndApply(vid){
-    const v = VAGAS.find(x=>x.id===vid);
-    if(v){
-      selected = v;
-      $('pillJob').textContent = v.t;
-      $('pillIc').innerHTML = icon(v.ic);
-      $('applyBtn').disabled = false;
-      document.querySelectorAll('.vaga').forEach((el, idx)=>{
-        if(VAGAS.filter(x => jobFilter==='Todas' || x.m.includes(jobFilter))[idx]?.id === vid){
-          el.classList.add('sel');
-        } else {
-          el.classList.remove('sel');
-        }
-      });
-    }
-    closeModal('jobModal');
-    go('form');
-  }
 
   /* ---------- Campos do Formulário ---------- */
   $('fUf').insertAdjacentHTML('beforeend', UFS.map(u=>`<option>${u}</option>`).join(''));
@@ -839,6 +809,7 @@
   document.querySelectorAll('#candForm input,#candForm select').forEach(i=>i.addEventListener('input',()=>{ const er=i.closest('.field')?.querySelector('.err'); if(er) er.style.display='none'; }));
   $('fOk').addEventListener('change',()=>{ $('eOk').style.display='none'; });
 
+  /* Autocompletar Bancos */
   function renderBanks(){
     const q=norm($('fBank').value), l=BANCOS.filter(b=>!q||norm(b[1]).includes(q)||b[0].includes(q));
     $('bankList').innerHTML = l.length ? l.map(b=>`<div class="bank-item" role="option" data-c="${b[0]}"><b>${b[0]}</b>${b[1]}</div>`).join('') : '<div class="bank-empty">Nenhum banco encontrado</div>';
@@ -851,14 +822,15 @@
   document.addEventListener('click', e=>{ if(!e.target.closest('.combo')) $('bankList').classList.remove('show'); });
 
   function cpfOk(c){
-    if(c.length!==11 || /^(\d) +$/.test(c)) return false;
+    if(c.length!==11 || /^(\d)\1+$/.test(c)) return false;
     for(let t=9;t<11;t++){ let s=0; for(let i=0;i<t;i++) s+=c[i]*(t+1-i); if((s*10%11)%10 != c[t]) return false; }
     return true;
   }
   function prefillForm(){ const u = sessionUser(); if(!u) return; $('fName').value=u.name; fPhoneInput.value=fmtPhone(u.phone); $('fCity').value=u.city; $('fCnh').value=u.cnh; }
 
-  let dados = null, codigoVaga = '';
+  let dados = null, protocolo = '';
 
+  /* ---------- Envio do Formulário ---------- */
   $('candForm').addEventListener('submit', e=>{
     e.preventDefault();
     const ph = fPhoneInput.value.replace(/\D/g,'');
@@ -902,30 +874,31 @@
   }
   async function enviar(){
     if(!API_URL) return true;
-    try{ const r=await fetch(API_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({codigoVaga,...dados,banco:dados.banco[0]+' '+dados.banco[1]})}); return r.ok; }catch(_){ return false; }
+    try{ const r=await fetch(API_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({protocolo,...dados,banco:dados.banco[0]+' '+dados.banco[1]})}); return r.ok; }catch(_){ return false; }
   }
   async function startStatus(){
-    codigoVaga=`RH-${new Date().getFullYear()}-${Math.floor(100000+Math.random()*900000)}`;
+    protocolo=`RH-${new Date().getFullYear()}-${Math.floor(100000+Math.random()*900000)}`;
     $('stWork').style.display='block'; $('stDone').style.display='none'; $('stErr').style.display='none'; $('stRing').style.display='grid';
     paintSteps(0); go('status');
     const sent=enviar();
     for(let i=0;i<STEPS.length;i++){ $('stTitle').textContent=STEPS[i][0]; $('stSub').textContent=STEPS[i][1]+'…'; paintSteps(i); await wait(1500); }
     if(!(await sent)){ $('stRing').style.display='none'; $('stTitle').textContent='Não foi possível enviar'; $('stSub').textContent='Verifique sua internet. Seus dados continuam preenchidos.'; $('stErr').style.display='grid'; return; }
     
+    /* Salvar na sessão/usuário */
     const d = dados;
     const u = getUsers()[d.phone] || { phone:d.phone, created:Date.now(), cands:[] };
-    Object.assign(u, {name:d.nome, city:d.cidade, cnh:d.cnh});
-    if(!u.cands.some(c=>c.code === codigoVaga)){
-      u.cands.unshift({code:codigoVaga, job:d.job, co:'RH TRANSPORTES', date:Date.now(), status:'Em análise'});
+    Object.assign(u, {name:d.nome, city:d.cidade, cnh:d.cnh, cpf:d.cpf, proprio:d.proprio});
+    if(!u.cands.some(c=>c.code === protocolo)){
+      u.cands.unshift({code:protocolo, job:d.job, co:'RH TRANSPORTES DRIVER', date:Date.now(), status:'Em análise'});
     }
     saveUser(u); store.set('rh_session', d.phone); refreshAvatars();
 
     paintSteps(3); await wait(500); finish();
   }
-  const sMsg = () => `Olá! Concluí meu cadastro no RH TRANSPORTES. Meu código da vaga é ${codigoVaga}.`;
+  const sMsg = () => `Olá! Concluí meu cadastro no RH TRANSPORTES DRIVER. Meu protocolo é ${protocolo}.`;
   function finish(){
     const d=dados, p=d.nome.split(/\s+/), cc=onlyD(d.conta);
-    $('dName').textContent=p[0]; $('dCode').textContent=codigoVaga;
+    $('dName').textContent=p[0]; $('dCode').textContent=protocolo;
     $('dRows').innerHTML=[['Nome',esc(p[0]+(p.length>1?' '+p[p.length-1]:''))],['CPF',`•••.•••.${d.cpf.slice(6,9)}-${d.cpf.slice(9)}`],['Banco',d.banco[1]],['Conta',`•••${cc.slice(-2)}`],['Vaga',d.job],['Status','<span style="color:var(--acc)">Em análise</span>']].map(r=>`<div class="info-row">${r[0]} <b>${r[1]}</b></div>`).join('');
     const a=$('waBtn'); if(WHATSAPP_RH){ a.href='https://wa.me/'+WHATSAPP_RH+'?text='+encodeURIComponent(sMsg()); a.style.display='flex'; } else a.style.display='none';
     $('stWork').style.display='none'; $('stDone').style.display='block'; $('stDone').scrollIntoView(); dados=null;
@@ -938,11 +911,11 @@
     const u = getUsers()[ph];
     if(u && u.cands.some(c => c.code === code)){
       store.set('rh_session', ph); $('loginForm').reset(); refreshAvatars();
-      toast(`Bem-vindo de volta, ${u.name.split(' ')[0]}!`); go('premium');
+      toast(`Bem-vindo de volta, ${u.name.split(' ')[0]}!`); go('journey');
     } else $('loginErr').style.display = 'flex';
   });
 
-  /* ---------- Premium ---------- */
+  /* ---------- Premium (Salários + 10%) ---------- */
   function renderPremium(){
     const cats = ['Todas', ...new Set(PREMIUM.map(p=>p.cat))];
     $('filters').innerHTML = cats.map(c=>`<button class="fchip ${c===premFilter?'on':''}" onclick="setFilter('${c}')">${c}</button>`).join('');
@@ -955,7 +928,7 @@
         <div class="role">${p.role}</div>
         <div class="loc">${icon('i-pin','sm')}${p.loc}</div>
         <div class="loc">${icon('i-id','sm')}CNH ${p.cnh} · ${p.ben.length} benefícios</div>
-        <div class="sal"><small>SALÁRIO MENSAL</small>${brl(p.sal)}</div>
+        <div class="sal"><small>SALÁRIO COM +30% DE REAJUSTE</small>${brl(p.sal)}</div>
         <button class="go">${done.has(p.role) ? icon('i-check','sm')+'Inscrito' : 'Candidatar-se'}</button>
       </div>`).join('');
   }
@@ -998,7 +971,7 @@
         <div class="ok-ring"><div>${icon('i-check')}</div></div>
         <h3 class="h">Candidatura enviada!</h3>
         <p class="m">${p.role} · ${p.co}</p>
-        <div class="ticket" style="margin-top:0"><small>Código da vaga</small><div class="code">${code}</div>
+        <div class="ticket" style="margin-top:0"><small>Número do protocolo</small><div class="code">${code}</div>
           <button class="copy" onclick="copyText('${code}', this)">${icon('i-copy')}<span>Copiar código</span></button></div>
         <button class="btn btn-ghost" style="margin-top:14px" onclick="closeModal('jobModal')">Continuar vendo vagas</button>
       </div>`;
@@ -1027,6 +1000,164 @@
   function logout(){ store.del('rh_session'); closeModal('logoutModal'); $('candForm').reset(); refreshAvatars(); toast('Você saiu da conta'); go('welcome'); }
 
   refreshAvatars();
+
+  /* ============ PROCESSO: documentos, entrevista, contrato ============ */
+  const DOCS = [['cnh','CNH (frente e verso)','Foto nítida e dentro da validade'],['rg','RG ou CPF','Frente e verso'],['crlv','CRLV do caminhão','Para quem tem caminhão próprio']];
+  const CARGAS = ['Grãos','Carga seca','Refrigerada','Tanque / MOPP','Munck','Mudanças'];
+  const docsOk = (u,j) => !!(j.docs.cnh || j.docs.rg) && (u.proprio !== 'Sim' || !!j.docs.crlv);
+  const docsTot = u => u.proprio === 'Sim' ? 2 : 1;
+  const docsDone = (u,j) => ((j.docs.cnh || j.docs.rg) ? 1 : 0) + (u.proprio === 'Sim' && j.docs.crlv ? 1 : 0);
+  const jr = u => (u.jr = u.jr || {docs:{}, ivw:null, ctr:null});
+  const mainCand = u => u.cands.find(c => /^RH TRANSPORTES/.test(c.co || ''));
+  const fmtCpf = c => (c||'').replace(/(\d{3})(\d{3})(\d{3})(\d{2})/,'$1.$2.$3-$4');
+  const maskCpf = v => { const d=onlyD(v).slice(0,11); return d.replace(/(\d{3})(\d)/,'$1.$2').replace(/(\d{3})(\d)/,'$1.$2').replace(/(\d{3})(\d{1,2})$/,'$1-$2'); };
+  const stage = u => { const j=jr(u); return !docsOk(u,j) ? 1 : !j.ivw ? 2 : !j.ctr ? 3 : 4; };
+  function setStatus(u, s){ const c = mainCand(u); if(c) c.status = s; saveUser(u); }
+  async function sync(ev, data, file){
+    if(!API_URL) return true;
+    try{ const fd = new FormData(); fd.append('evento', ev); fd.append('dados', JSON.stringify(data)); if(file) fd.append('arquivo', file); return (await fetch(API_URL,{method:'POST',body:fd})).ok; }catch(_){ return false; }
+  }
+
+  function renderJourney(){
+    const u = sessionUser(); if(!u) return;
+    const j = jr(u), c = stage(u), tot = docsTot(u), nd = docsDone(u,j);
+    const S = [
+      ['Cadastro','Dados pessoais e bancários enviados'],
+      ['Documentos', nd + ' de ' + tot + ' enviados'],
+      ['Entrevista', j.ivw ? 'Respostas enviadas ao RH' : 'Perguntas rápidas para o RH'],
+      ['Contrato digital', j.ctr ? 'Assinado em ' + new Date(j.ctr.ts).toLocaleDateString('pt-BR') : 'Leia e assine pelo celular'],
+      ['Boas-vindas','Orientações para o primeiro dia']
+    ];
+    const pct = c >= 4 ? 100 : c * 20;
+    $('jPct').textContent = pct + '%'; $('jBar').style.width = pct + '%';
+    $('jTxt').textContent = c >= 4 ? 'Processo concluído' : 'Próxima etapa: ' + S[c][0];
+    $('jSub').textContent = mainCand(u)?.job || 'Cadastro, entrevista e contrato';
+    $('jSteps').innerHTML = S.map((s,i) => `<button class="js ${i<c?'done':i===c?'now':'lock'}" onclick="${i===0 ? "toast('Cadastro concluído')" : i<=c ? `openStep(${i})` : "toast('Conclua a etapa anterior','i-lock')"}"><div class="dot">${i<c ? icon('i-check') : i+1}</div><div><b>${s[0]}</b><span>${s[1]}</span></div>${icon(i<=c ? 'i-arrow' : 'i-lock','sm')}</button>`).join('');
+  }
+
+  function openStep(i){
+    const u = sessionUser(); if(!u) return;
+    $('stepSheet').innerHTML = '<div class="grab"></div>' + [()=>'', sheetDocs, sheetIvw, sheetCtr, sheetWelcome][i](u);
+    $('stepModal').classList.add('show'); $('stepSheet').scrollTop = 0;
+    if(i === 3) initContract();
+  }
+  function closeStep(){ closeModal('stepModal'); }
+
+  /* ---- Documentos ---- */
+  function sheetDocs(u){
+    const j = jr(u);
+    const show = d => d[0]==='crlv' ? u.proprio==='Sim' : d[0]==='cnh' ? !(j.docs.rg && !j.docs.cnh) : !j.docs.cnh;
+    return `<h3 class="h">Documentos</h3><p class="m">Envie a CNH ou o RG (só um dos dois). Aceitamos imagem ou PDF de até 8 MB.</p>` +
+      DOCS.filter(show).map(d => `<div class="docrow ${j.docs[d[0]]?'ok':''}"><div class="vaga-ic" style="width:40px;height:40px">${icon(j.docs[d[0]]?'i-check':'i-id')}</div><div><b>${d[1]}</b><small>${j.docs[d[0]] ? esc(j.docs[d[0]]) : d[2]}</small></div><button class="mini-copy" onclick="pickDoc('${d[0]}')">${j.docs[d[0]] ? 'Trocar' : 'Enviar'}</button></div>`).join('') +
+      `<button class="btn btn-primary" style="margin-top:18px" onclick="closeStep()">${docsOk(u,j) ? 'Concluir' : 'Fechar'}</button>`;
+  }
+  function pickDoc(k){
+    const f = document.createElement('input'); f.type = 'file'; f.accept = 'image/*,application/pdf';
+    f.onchange = async () => {
+      const x = f.files[0]; if(!x) return;
+      if(x.size > 8*1048576){ toast('Arquivo acima de 8 MB','i-alert'); return; }
+      const u = sessionUser(), j = jr(u);
+      if(!(await sync('documento',{protocolo:mainCand(u)?.code, tipo:k, nome:x.name}, x))){ toast('Falha no envio. Tente de novo','i-alert'); return; }
+      j.docs[k] = x.name;
+      if(docsOk(u,j)) setStatus(u,'Documentos enviados'); else saveUser(u);
+      openStep(1); renderJourney();
+    };
+    f.click();
+  }
+
+  /* ---- Entrevista ---- */
+  const pk = el => el.parentNode.querySelectorAll('.pk').forEach(x => x.classList.toggle('on', x === el));
+  const pkBtns = (arr, extra='') => arr.map(t => `<button type="button" class="pk" onclick="pk(this)">${t}</button>`).join('');
+  function sheetIvw(u){
+    const j = jr(u), v = j.ivw;
+    if(v) return `<div class="sheet-ok"><div class="ok-ring"><div>${icon('i-check')}</div></div><h3 class="h">Entrevista enviada</h3><p class="m">O recrutador entra em contato pelo WhatsApp ${fmtPhone(u.phone)}.</p></div><div class="actions"><button class="btn btn-primary" onclick="closeStep()">Fechar</button>${j.ctr ? '' : '<button class="btn btn-ghost" onclick="ivwReset()">Refazer respostas</button>'}</div>`;
+    const opt = a => '<option value="" selected>Selecione</option>' + a.map(x=>`<option>${x}</option>`).join('');
+    return `<h3 class="h">Entrevista</h3><p class="m">Responda rápido para o RH conhecer seu perfil.</p>
+      <div class="sub-t">Sobre você</div>
+      <div class="field"><label class="lb">Experiência como motorista</label><select id="iExp" class="noic" required>${opt(['Menos de 1 ano','1 a 3 anos','3 a 5 anos','Mais de 5 anos'])}</select></div>
+      <div class="field"><label class="lb">Cargas que já transportou</label><div class="chips" id="iCar">${CARGAS.map(c=>`<button type="button" class="fchip" onclick="this.classList.toggle('on')">${c}</button>`).join('')}</div></div>
+      <div class="field"><label class="lb">Topa viagens longas (mais de 3 dias)?</label><div class="slots" id="iVia" style="grid-template-columns:1fr 1fr">${pkBtns(['Sim','Não'])}</div></div>
+      <div class="field"><label class="lb">Quando pode começar?</label><select id="iIni" class="noic" required>${opt(['Imediatamente','Em até 15 dias','Em até 30 dias'])}</select></div>
+      <div class="field"><label class="lb">Pretensão salarial em R$ (opcional)</label><input id="iSal" class="noic" inputmode="numeric" placeholder="Ex.: 8000" oninput="this.value=onlyD(this.value).slice(0,6)"></div>
+      <div class="err" id="iErr">Responda todas as perguntas para continuar.</div>
+      <button class="btn btn-primary" style="margin-top:12px" onclick="ivwSave()">Enviar entrevista</button>`;
+  }
+  async function ivwSave(){
+    const u = sessionUser(), on = s => document.querySelector(s + ' .pk.on');
+    const exp = $('iExp').value, ini = $('iIni').value, via = on('#iVia');
+    const cargas = [...document.querySelectorAll('#iCar .fchip.on')].map(x => x.textContent);
+    if(!exp || !ini || !via || !cargas.length){ $('iErr').style.display = 'block'; return; }
+    const v = {exp, ini, via:via.textContent, cargas, sal:onlyD($('iSal').value)};
+    if(!(await sync('entrevista',{protocolo:mainCand(u)?.code, ...v}))){ toast('Falha no envio. Tente de novo','i-alert'); return; }
+    jr(u).ivw = v; setStatus(u,'Aguardando entrevista'); openStep(2); renderJourney();
+  }
+  function ivwReset(){ const u = sessionUser(); jr(u).ivw = null; setStatus(u,'Documentos enviados'); openStep(2); renderJourney(); }
+
+  /* ---- Contrato digital ---- */
+  function ctText(u){
+    const m = mainCand(u) || {}, v = VAGAS.find(x => x.t === m.job) || {};
+    const r = {nome:esc(u.name), cpf:fmtCpf(u.cpf), cidade:esc(u.city), vaga:esc(m.job||''), sal:v.sal ? v.sal + ' por mês' : 'valor informado pelo RH'};
+    return `<p>Pelo presente instrumento, <b>${EMPRESA}</b> ("EMPREGADORA") e <b>${r.nome}</b>, CPF ${r.cpf}, residente em ${r.cidade} ("EMPREGADO(A)"), ajustam o que segue:</p>` +
+      CONTRATO.map((t,i) => `<p><b>Cláusula ${i+1}ª.</b> ${t.replace(/\{(\w+)\}/g, (_,k) => r[k] ?? '')}</p>`).join('');
+  }
+  function sheetCtr(u){
+    const j = jr(u);
+    if(j.ctr) return `<div class="sheet-ok"><div class="ok-ring"><div>${icon('i-check')}</div></div><h3 class="h">Contrato assinado</h3><p class="m">Assinado em ${new Date(j.ctr.ts).toLocaleString('pt-BR')}</p></div>
+      <div class="ticket" style="margin-top:0"><small>Código de autenticação</small><div class="code" style="font-size:22px">${j.ctr.auth}</div><button class="copy" onclick="copyText('${j.ctr.auth}',this)">${icon('i-copy')}<span>Copiar código</span></button></div>
+      <div class="actions"><button class="btn btn-primary" onclick="printContract()">Ver contrato / salvar em PDF</button><button class="btn btn-ghost" onclick="openStep(4)">Próximos passos</button></div>`;
+    return `<h3 class="h">Contrato digital</h3><p class="m">Role até o fim, confira seus dados e assine com o dedo.</p>
+      <div class="contract" id="ctBox" onscroll="ctScroll()">${ctText(u)}</div>
+      <label class="check" style="margin:14px 0 8px"><input type="checkbox" id="cOk" disabled> Li o contrato inteiro e concordo com os termos.</label>
+      ${CODIGO_RH ? '<div class="field"><label class="lb">Código de liberação do RH</label><input id="cCod" class="noic" autocapitalize="characters" placeholder="Informado pelo recrutador"></div>' : ''}
+      <div class="field"><label class="lb">Confirme seu CPF</label><input id="cCpf" class="noic" inputmode="numeric" maxlength="14" placeholder="000.000.000-00" oninput="this.value=maskCpf(this.value)"></div>
+      <label class="lb">Assinatura</label><div class="sig"><canvas id="sigC"></canvas><span>Assine aqui com o dedo</span></div>
+      <button class="link" style="margin:4px 0 12px" onclick="sigClear()">Limpar assinatura</button>
+      <div class="err" id="cErr" style="margin:0 0 12px"></div>
+      <button class="btn btn-primary" onclick="sign()">Assinar contrato</button>`;
+  }
+  let sigDirty = false;
+  function ctScroll(){ const b = $('ctBox'), o = $('cOk'); if(b && o && b.scrollTop + b.clientHeight >= b.scrollHeight - 8) o.disabled = false; }
+  function initContract(){
+    const cv = $('sigC'); if(!cv) return; sigDirty = false;
+    const r = cv.getBoundingClientRect(), k = devicePixelRatio || 1; cv.width = r.width*k; cv.height = r.height*k;
+    const g = cv.getContext('2d'); g.scale(k,k); g.lineWidth = 2.4; g.lineCap = g.lineJoin = 'round'; g.strokeStyle = '#0A1628';
+    let d = false; const p = e => { const b = cv.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top]; };
+    cv.onpointerdown = e => { d = true; cv.setPointerCapture(e.pointerId); g.beginPath(); g.moveTo(...p(e)); };
+    cv.onpointermove = e => { if(!d) return; g.lineTo(...p(e)); g.stroke(); if(!sigDirty){ sigDirty = true; cv.nextElementSibling.style.display = 'none'; } };
+    cv.onpointerup = cv.onpointercancel = () => { d = false; };
+    ctScroll();
+  }
+  function sigClear(){ const cv = $('sigC'); cv.getContext('2d').clearRect(0,0,cv.width,cv.height); sigDirty = false; cv.nextElementSibling.style.display = ''; }
+  async function sign(){
+    const u = sessionUser(); let er = '';
+    if(CODIGO_RH && $('cCod').value.trim().toUpperCase() !== CODIGO_RH.toUpperCase()) er = 'Código do RH incorreto.';
+    else if(u.cpf && onlyD($('cCpf').value) !== u.cpf) er = 'O CPF não confere com o do cadastro.';
+    else if(!sigDirty) er = 'Faça sua assinatura no quadro branco.';
+    else if(!$('cOk').checked) er = 'Role o contrato até o fim e marque o aceite.';
+    if(er){ $('cErr').textContent = er; $('cErr').style.display = 'block'; return; }
+    const ts = Date.now(), img = $('sigC').toDataURL('image/png'); let auth;
+    try{ const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(u.cpf + '|' + ts + '|' + ctText(u))); auth = [...new Uint8Array(h)].map(x => x.toString(16).padStart(2,'0')).join('').slice(0,16).toUpperCase(); }
+    catch(_){ auth = (ts.toString(36) + Math.random().toString(36).slice(2,8)).toUpperCase(); }
+    if(!(await sync('contrato',{protocolo:mainCand(u)?.code, ts, auth, assinatura:img}))){ toast('Falha no envio. Tente de novo','i-alert'); return; }
+    jr(u).ctr = {ts, auth, img}; setStatus(u,'Contrato assinado'); openStep(3); renderJourney();
+  }
+  function printContract(){
+    const u = sessionUser(), c = jr(u).ctr, w = window.open('','_blank');
+    if(!w){ toast('Libere os pop-ups para abrir','i-alert'); return; }
+    w.document.write(`<!doctype html><meta charset="utf-8"><title>Contrato - ${esc(u.name)}</title><body style="font:15px/1.6 Georgia,serif;max-width:720px;margin:32px auto;padding:0 20px;color:#111"><h2>CONTRATO DE TRABALHO · ${EMPRESA}</h2>${ctText(u)}<p style="margin-top:36px">${esc(u.city)}, ${new Date(c.ts).toLocaleString('pt-BR')}</p><img src="${c.img}" style="height:90px;border-bottom:1px solid #000"><p><b>${esc(u.name)}</b> · CPF ${fmtCpf(u.cpf)}<br>Assinatura eletrônica · Código de autenticação ${c.auth}</p><script>setTimeout(function(){print()},400)<\/script>`);
+    w.document.close();
+  }
+
+  /* ---- Boas-vindas ---- */
+  function sheetWelcome(u){
+    const code = mainCand(u)?.code || '';
+    return `<div class="sheet-ok"><div class="ok-ring"><div>${icon('i-badge')}</div></div><h3 class="h">Tudo certo, ${esc(u.name.split(' ')[0])}!</h3><p class="m">Seu contrato está assinado. O RH vai confirmar sua data de início.</p></div>
+      <div class="sub-t">No primeiro dia, leve</div>
+      <div class="benefits" style="flex-direction:column;flex-wrap:nowrap">
+        <span>${icon('i-check')}CNH, RG e CPF originais</span><span>${icon('i-check')}Carteira de trabalho digital liberada no gov.br</span><span>${icon('i-check')}Exame admissional (o RH agenda com você)</span><span>${icon('i-check')}Dados do banco para o salário (já enviados)</span></div>
+      ${WHATSAPP_RH ? `<a class="btn btn-wa" href="https://wa.me/${WHATSAPP_RH}?text=${encodeURIComponent('Olá! Assinei meu contrato. Protocolo ' + code)}" target="_blank" rel="noopener">Falar com o RH no WhatsApp</a>` : ''}
+      <button class="btn btn-ghost" onclick="closeStep()">Fechar</button>`;
+  }
 </script>
 </body>
 </html>
